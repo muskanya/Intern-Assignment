@@ -18,7 +18,6 @@ The application provides real-time project tracking, background job processing f
 ✅ Task organization with priority levels  
 ✅ Async background workflows (notifications & summaries)  
 ✅ Real-time loaders and error handling  
-✅ Test users for demo purposes  
 ✅ Material-UI based responsive design
 
 ---
@@ -61,16 +60,6 @@ npm start
 ```
 
 Open http://localhost:3000
-
----
-
-## 🔐 Test Accounts
-
-| Name          | Email               | Password    |
-| ------------- | ------------------- | ----------- |
-| Alice Johnson | alice@example.com   | password123 |
-| Bob Smith     | bob@example.com     | password123 |
-| Charlie Brown | charlie@example.com | password123 |
 
 ---
 
@@ -141,23 +130,6 @@ Open http://localhost:3000
 
 ---
 
-## 📝 AI Usage
+## 🎥 Walkthrough Video
 
-This project was developed with GitHub Copilot assistance for:
-
-- Code scaffolding
-- Component structure
-- Documentation
-- Error handling
-
-All code has been manually reviewed and tested.
-
----
-
-## 📄 License
-
-Provided as-is for evaluation purposes.
-
----
-
-**Version:** 1.0.0 | **Last Updated:** April 2026
+[Walkthrough Video Drive Link](https://drive.google.com/your-link-here)
